@@ -1,0 +1,39 @@
+
+---
+
+## 🎨 Étape 2 : Le style CSS (`style.css`)
+Créez un fichier nommé **`style.css`** dans le même dossier pour ajouter de fins ajustements de couleurs inspirés des interfaces de trading pros :
+
+```css
+/* Personnalisation de la barre de défilement pour coller au look TradingView */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #0b0e14;
+}
+::-webkit-scrollbar-thumb {
+    background: #2a2e39;
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #363c4e;
+}
+
+/* Animation douce pour les changements de prix */
+.price-up {
+    animation: flash-green 0.5s ease-out;
+}
+.price-down {
+    animation: flash-red 0.5s ease-out;
+}
+
+@keyframes flash-green {
+    0% { background-color: rgba(16, 185, 129, 0.2); }
+    100% { background-color: transparent; }
+}
+@keyframes flash-red {
+    0% { background-color: rgba(244, 63, 94, 0.2); }
+    100% { background-color: transparent; }
+}
